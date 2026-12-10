@@ -305,6 +305,37 @@
   .reroll-btn.confirm{background:#ff4757;box-shadow:0 4px 0 #991b1b;font-size:15px;line-height:1.3}
   .reroll-note{font-size:13px;font-weight:700;color:var(--ink-soft);margin:8px 2px 0;line-height:1.45}
 
+  /* ---------- DAILY REWARD ---------- */
+  .daily-card{
+    margin-top:10px;border-radius:20px;padding:14px;color:#fff;display:flex;gap:12px;align-items:center;
+    background:linear-gradient(120deg,#b45309,#db2777 55%,#7c3aed);border:3px solid #1c2a10;box-shadow:0 6px 0 rgba(28,42,16,.22);
+  }
+  .daily-card .ad-ico{font-size:38px;line-height:1;flex:0 0 auto}
+  .daily-card .ad-txt{flex:1;min-width:0}
+  .daily-card h3{font-family:var(--font-display);font-weight:600;font-size:18px;margin:0;line-height:1.2}
+  .daily-card p{margin:3px 0 0;font-size:13px;font-weight:700;line-height:1.4;opacity:.92}
+  .daily-btn{
+    font-family:var(--font-display);font-weight:700;font-size:16px;border:3px solid #1c2a10;cursor:pointer;
+    background:var(--gold);color:#78350f;border-radius:14px;padding:12px 14px;box-shadow:0 4px 0 #92400e;
+    line-height:1.2;flex:0 0 auto;max-width:42%;
+  }
+  .daily-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #92400e}
+  .daily-btn:disabled{background:#d6d3cd;color:#78716c;box-shadow:0 4px 0 #57534e;cursor:not-allowed}
+  @media(max-width:420px){.daily-card{flex-wrap:wrap}.daily-btn{max-width:none;width:100%}}
+  .buy-mode-btn{
+    font-family:var(--font-display);font-weight:700;font-size:15px;border:2.5px solid #1c2a10;cursor:pointer;
+    background:var(--gold);color:#78350f;border-radius:14px;padding:9px 14px;box-shadow:var(--shadow);margin-bottom:10px;
+  }
+  .buy-mode-btn.max{background:linear-gradient(120deg,#8b5cf6,#ec4899);color:#fff}
+  .pet-prog{font-size:11.5px;font-weight:900;color:var(--green-deep);margin:2px 0 0}
+  @media (prefers-color-scheme: dark){.pet-prog{color:#a3e635}}
+  .farm.sky{background:linear-gradient(180deg,#0ea5e9 0%,#7dd3fc 34%,#fef9c3 34.2%,#fde68a 62%,#f59e0b 100%)}
+  .farm.sky .sun{background:radial-gradient(circle at 40% 38%,#fff7ae,#ffd93b 65%,#ffb703)}
+  .farm.sky .fence{background:repeating-linear-gradient(90deg,#0369a1 0 10px,transparent 10px 44px),linear-gradient(#38bdf8,#0369a1);border-top-color:#075985;border-bottom-color:#075985}
+  .farm.sky .tap-hint{color:#0c4a6e;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+  .farm.sky .hero{background:#f0f9ff}
+  .stage-tab.sky-tab.active{background:linear-gradient(120deg,#0284c7,#f59e0b);border-color:#1c2a10}
+
   /* ---------- BOSS ---------- */
   .boss-card{
     margin-top:16px;border-radius:22px;padding:18px;color:#fff;text-align:center;
@@ -352,6 +383,44 @@
     padding:12px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.35);transition:transform .3s ease;max-width:92vw;text-align:center;
   }
   .toast.show{transform:translate(-50%,0)}
+
+  /* ===== VISUAL UPGRADE — stage colour, glow, motion (no new text) ===== */
+  .stage-tabs{margin-top:12px}
+  .stage-tab{padding:13px 8px;border-radius:18px;transition:transform .15s ease, box-shadow .2s ease, background .25s ease}
+  .stage-tab.active{transform:scale(1.03);box-shadow:0 6px 0 rgba(28,42,16,.25),0 0 18px rgba(88,195,34,.55);background:linear-gradient(120deg,#4ade80,#16a34a);color:#fff}
+  .stage-tab.anime-tab.active{box-shadow:0 6px 0 rgba(28,42,16,.25),0 0 18px rgba(219,39,119,.6)}
+  .stage-tab.sky-tab.active{box-shadow:0 6px 0 rgba(28,42,16,.25),0 0 18px rgba(2,132,199,.6)}
+  .farm{transition:background .5s ease, box-shadow .3s ease}
+  .farm::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 20% 85%, rgba(255,255,255,.35) 0 8px, transparent 9px),radial-gradient(circle at 75% 80%, rgba(255,255,255,.28) 0 6px, transparent 7px),radial-gradient(circle at 55% 88%, rgba(255,255,255,.22) 0 5px, transparent 6px)}
+  .farm.anime{background:linear-gradient(180deg,#2e1065 0%,#7c3aed 30%,#ec4899 34.2%,#f9a8d4 55%,#db2777 100%)}
+  .farm.anime::before{background:radial-gradient(circle at 18% 20%, rgba(255,255,255,.9) 0 3px, transparent 4px),radial-gradient(circle at 82% 12%, rgba(255,255,255,.8) 0 2px, transparent 3px),radial-gradient(circle at 60% 28%, rgba(253,224,255,.9) 0 3px, transparent 4px),radial-gradient(circle at 30% 82%, rgba(255,255,255,.5) 0 8px, transparent 9px),radial-gradient(circle at 78% 78%, rgba(255,255,255,.4) 0 6px, transparent 7px)}
+  .farm.sky{background:linear-gradient(180deg,#0369a1 0%,#38bdf8 30%,#fef9c3 34.2%,#fde68a 58%,#f59e0b 100%)}
+  .farm.sky::before{background:radial-gradient(circle at 22% 18%, #fff 0 14px, transparent 15px),radial-gradient(circle at 70% 10%, #fff 0 10px, transparent 11px),radial-gradient(circle at 45% 24%, rgba(255,255,255,.85) 0 8px, transparent 9px),radial-gradient(circle at 15% 82%, rgba(255,255,255,.45) 0 7px, transparent 8px),radial-gradient(circle at 85% 80%, rgba(255,255,255,.35) 0 6px, transparent 7px)}
+  .hero-zone{z-index:6}
+  .hero{position:relative;width:clamp(168px,46vw,216px);height:clamp(168px,46vw,216px);border-width:6px;box-shadow:0 12px 0 rgba(28,42,16,.25),0 0 0 10px rgba(255,198,26,.28),0 0 34px 8px rgba(255,198,26,.45)}
+  .hero::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:3px solid rgba(255,255,255,.65);animation:ringPulse 1.8s ease-out infinite;pointer-events:none}
+  @keyframes ringPulse{0%{transform:scale(.92);opacity:.9}70%{transform:scale(1.12);opacity:0}100%{transform:scale(1.12);opacity:0}}
+  .hero-emoji{font-size:clamp(76px,21vw,96px)}
+  .hero.squish{animation:squish .18s ease, heroPop .18s ease}
+  @keyframes heroPop{0%{transform:scale(1)}40%{transform:scale(.86,1.1)}100%{transform:scale(1)}}
+  .tap-ring{position:absolute;z-index:19;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:4px solid rgba(255,255,255,.9);box-shadow:0 0 16px rgba(255,198,26,.9);pointer-events:none;animation:ringOut .45s ease-out forwards}
+  @keyframes ringOut{from{transform:scale(.4);opacity:1}to{transform:scale(1.6);opacity:0}}
+  .sparkle{position:absolute;z-index:19;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle,#fff7ae,#ffc61a 70%);box-shadow:0 0 10px rgba(255,198,26,.9);pointer-events:none;animation:sparkFly .6s ease-out forwards}
+  @keyframes sparkFly{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--dx,0px),var(--dy,-40px)) scale(.3)}}
+  .float-txt{font-size:27px;text-shadow:0 2px 0 #b45309,0 0 16px rgba(255,198,26,.95),0 0 4px #fff}
+  .coin-pop{width:54px;height:54px;font-size:22px;box-shadow:0 4px 0 rgba(146,64,14,.4),0 0 18px rgba(255,198,26,.8)}
+  .golden-pop{width:96px;height:96px;box-shadow:0 0 0 6px rgba(255,198,26,.45),0 0 44px 14px rgba(255,198,26,.85)}
+  .farm-pet{animation:petBob 2.6s ease-in-out infinite;box-shadow:0 5px 0 rgba(28,42,16,.25),0 0 10px rgba(255,255,255,.35)}
+  @keyframes petBob{0%,100%{margin-top:0}50%{margin-top:-5px}}
+  .pet-card{border-width:2.5px;box-shadow:var(--shadow),0 0 0 3px rgba(88,195,34,.08);transition:transform .15s ease, box-shadow .2s ease}
+  .pet-card:active{transform:scale(.98)}
+  .pet-emoji{width:84px;height:84px;flex-basis:84px;font-size:38px;border-radius:20px;background:linear-gradient(145deg,#fef9c3,#fde68a);box-shadow:inset 0 -4px 0 rgba(180,83,9,.18),0 4px 10px rgba(28,42,16,.18)}
+  .pet-bar{height:9px;background:rgba(88,195,34,.16);border:2px solid var(--card-line);border-radius:99px;overflow:hidden;margin-top:7px}
+  .pet-bar i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--green),#a3e635,#ffc61a);border-radius:99px;transition:width .35s ease}
+  .buy-btn.can{box-shadow:0 4px 0 #1d630b,0 0 14px rgba(88,195,34,.7)}
+  .combo{box-shadow:0 4px 12px rgba(0,0,0,.3)}
+  .rank-card{border-width:2.5px}
+  .progress{height:16px}
   @media (prefers-reduced-motion: reduce){
     .hero,.coin-ico,.cloud,.tap-hint,.buy-btn.can{animation:none!important}
     .farm-pet{transition:none}
@@ -373,13 +442,6 @@
     <div class="hud-chip"><b id="multChip">×1.0</b><span>Bonus</span></div>
     <button class="sound-btn" id="soundBtn" aria-label="Turn sound off">🔊</button>
   </div>
-
-  <!-- STAGE TABS -->
-  <div class="stage-tabs" role="tablist" aria-label="Choose your world">
-    <button class="stage-tab active" id="tabStage1" role="tab" aria-selected="true">🌾 Stage 1 · Pet Farm</button>
-    <button class="stage-tab anime-tab" id="tabStage2" role="tab" aria-selected="false">🌸 Stage 2 · Anime World <span id="tab2Lock">🔒</span></button>
-  </div>
-  <div class="stage2-lock-note" id="stage2LockNote">🔒 <b>Stage 2 — Anime World</b> unlocks after your <b>1st Prestige</b> (see the ⭐ Prestige section below). Prestige once to open a second farm with 6 brand-new generated anime pets — and a Final Boss.</div>
 
   <!-- FARM -->
   <div class="farm" id="farm" aria-label="Your pet farm. Tap the big pet to earn coins.">
@@ -405,6 +467,15 @@
     </div>
   </div>
 
+  <!-- STAGE TABS -->
+  <div class="stage-tabs" role="tablist" aria-label="Choose your world">
+    <button class="stage-tab active" id="tabStage1" role="tab" aria-selected="true">🌾 Stage 1 · Pet Farm</button>
+    <button class="stage-tab anime-tab" id="tabStage2" role="tab" aria-selected="false">🌸 Stage 2 · Anime World <span id="tab2Lock">🔒</span></button>
+    <button class="stage-tab sky-tab" id="tabStage3" role="tab" aria-selected="false">☁️ Stage 3 · Sky World <span id="tab3Lock">🔒</span></button>
+  </div>
+  <div class="stage2-lock-note" id="stage2LockNote">🔒 <b>Stage 2 — Anime World</b> unlocks after your <b>1st Prestige</b> (see the ⭐ Prestige section below). Prestige once to open a second farm with 6 brand-new generated anime pets — and a Final Boss.</div>
+  <div class="stage2-lock-note" id="stage3LockNote">🔒 <b>Stage 3 — Sky World</b> unlocks after your <b>2nd Prestige</b>. Prestige twice to open a third farm high in the clouds with 6 brand-new sky pets — and the Golden Storm Boss.</div>
+
   <!-- RANK -->
   <div class="rank-card">
     <div class="rank-row">
@@ -424,10 +495,21 @@
     <button class="ad-watch-btn" id="rewardedAdBtn">▶ Watch ad for 2× coins</button>
   </div>
 
+  <!-- DAILY REWARD -->
+  <div class="daily-card" id="dailyCard">
+    <div class="ad-ico" aria-hidden="true">🎁</div>
+    <div class="ad-txt">
+      <h3>Daily Reward</h3>
+      <p id="dailyText">Come back every day — your reward grows each day in a row!</p>
+    </div>
+    <button class="daily-btn" id="dailyBtn">🎁 Claim reward</button>
+  </div>
+
   <!-- SHOP — STAGE 1 -->
   <div id="stage1Shop">
     <h2>🛒 Pet Shop</h2>
     <p class="sec-sub">Every pet you own wanders your farm and earns coins every second — even while you just watch.</p>
+    <button class="buy-mode-btn" id="buyModeBtn">Buy ×1 — tap to switch to MAX</button>
     <div class="shop" id="shop"></div>
   </div>
 
@@ -448,6 +530,26 @@
       <div class="boss-hp-text" id="bossHpText">Boss HP: 500 / 500</div>
       <p><b>Reward:</b> 50,000 coins + a permanent <b>+10% coin bonus</b> (stacks every time you win). After a win the boss returns in <b>1 hour</b> — or straight after your next <b>Rebirth</b>. Lose the 30-second timer and there's <b>no penalty</b> — just try again. <span id="bossBonusNow">Boss bonus so far: +0% (0 wins)</span></p>
       <button class="boss-fight-btn" id="bossFightBtn" disabled>⚔️ Fight the Boss</button>
+    </div>
+  </div>
+
+  <!-- STAGE 3 — SKY WORLD -->
+  <div id="stage3Area" style="display:none">
+    <h2>☁️ Sky World Shop</h2>
+    <p class="sec-sub">Six one-of-a-kind sky pets, generated just for your farm — original names, faces and powers. They earn into the <b>same coin total</b>, count toward the <b>same Prestige Stars</b>, and the <b>same ad 2× boost</b> applies here too.</p>
+    <div class="shop" id="shop3"></div>
+    <button class="reroll-btn" id="reroll3Btn">🎲 Re-roll all 6 sky pets — 100,000 coins</button>
+    <p class="reroll-note">Re-rolling generates 6 brand-new sky pets and replaces the ones you own in Sky World. Your Stage 1 farm, Anime World, Prestige Stars and boss bonuses are not touched.</p>
+
+    <!-- SKY BOSS -->
+    <div class="boss-card" id="boss3Card">
+      <h3>⛈️ Sky Boss — Golden Storm Boss</h3>
+      <p id="boss3Status">Own all 6 Sky World pets to summon the boss.</p>
+      <button class="boss-face-btn" id="boss3Btn" aria-label="Golden Storm Boss" disabled>⛈️🌩️</button>
+      <div class="boss-hp"><i id="boss3HpBar"></i></div>
+      <div class="boss-hp-text" id="boss3HpText">Boss HP: 2,000 / 2,000</div>
+      <p><b>Reward:</b> 250,000 coins + a permanent <b>+15% coin bonus</b> (stacks every time you win). After a win the boss returns in <b>1 hour</b> — or straight after your next <b>Rebirth</b>. Lose the 30-second timer and there's <b>no penalty</b> — just try again. <span id="boss3BonusNow">Boss bonus so far: +0% (0 wins)</span></p>
+      <button class="boss-fight-btn" id="boss3FightBtn" disabled>⚔️ Fight the Boss</button>
     </div>
   </div>
 
@@ -509,6 +611,9 @@
       <li>After 2 Rebirths or 1,000,000 coins in a run, <b>Prestige</b> unlocks — reset everything for permanent ⭐ stars worth +25% coins each.</li>
       <li>Your <b>1st Prestige</b> opens <b>Stage 2 — Anime World</b>: a second farm with 6 generated anime pets (re-roll them for 10,000 coins).</li>
       <li>Own all 6 anime pets to face the <b>Shadow Star Boss</b> — tap it down in 30 seconds for 50,000 coins and +10% coins forever, every win.</li>
+      <li>Claim your <b>🎁 Daily Reward</b> every day — the coins grow each day in a row, and every 7th day also gives you a ⭐ Prestige Star.</li>
+      <li>After your <b>2nd Prestige</b>, <b>Stage 3 — Sky World</b> opens: 6 new sky pets and the <b>Golden Storm Boss</b> (2,000 HP, 250,000 coins + 15% forever per win).</li>
+      <li>Tap <b>Buy ×1 / Buy MAX</b> above the Pet Shop to buy as many of a pet as you can afford at once. Each pet card also shows how close you are to affording the next one.</li>
     </ol>
   </div>
 
@@ -577,8 +682,10 @@
   var PETS = [
     { id:"bananaChimp", name:"Banana Chimp", emoji:"🍌🐵", rarity:"Common",    rclass:"r-common",    cost:50,     income:1,    desc:"A cheeky chimp in a banana suit who loves to bounce.", alt:"Banana Chimp, a cheeky chimp in a banana suit" },
     { id:"coffeeNinja", name:"Coffee Ninja", emoji:"☕🥷", rarity:"Rare",      rclass:"r-rare",      cost:300,    income:6,    desc:"A sneaky little coffee cup who tiptoes around the farm.", alt:"Coffee Ninja, a sneaky coffee cup ninja" },
+    { id:"sunnyDuck", name:"Sunny Duck", emoji:"🦆☀️", rarity:"Rare",      rclass:"r-rare",      cost:800,    income:16,   desc:"A cheerful duck who carries a tiny sun wherever she waddles.", alt:"Sunny Duck, a cheerful duck with a tiny sun" },
     { id:"sneakerShark", name:"Sneaker Shark", emoji:"🦈👟", rarity:"Epic",      rclass:"r-epic",      cost:1500,   income:32,   desc:"A friendly shark wearing sneakers, always ready to run.", alt:"Sneaker Shark, a shark wearing sneakers" },
     { id:"drumLog", name:"Drum Log", emoji:"🪵🥁", rarity:"Legendary", rclass:"r-legendary", cost:7500,   income:160,  desc:"A wooden log that drums a happy beat all day long.", alt:"Drum Log, a wooden log that drums" },
+    { id:"mapleFox", name:"Maple Fox", emoji:"🦊🍁", rarity:"Legendary", rclass:"r-legendary", cost:25000,  income:550,  desc:"A warm orange fox who rustles through autumn leaves all day.", alt:"Maple Fox, a warm orange fox in autumn leaves" },
     { id:"bomberCroco", name:"Bomber Croco", emoji:"🐊✈️", rarity:"Mythic",    rclass:"r-mythic",    cost:40000,  income:850,  desc:"A crocodile pilot who zooms over the farm in his plane.", alt:"Bomber Croco, a crocodile pilot" },
     { id:"cosmicCow", name:"Cosmic Cow", emoji:"🐮🪐", rarity:"Cosmic", rclass:"r-god",     cost:200000, income:5000, desc:"A gentle cow with a planet ring, visiting from space.", alt:"Cosmic Cow, a cow with a planet ring" }
   ];
@@ -598,7 +705,9 @@
     owned: {}, glove: 0, magnet: 0,
     rebirths: 0, prestigeStars: 0, prestiges: 0, combo: 0, comboTimer: 0,
     boostUntil: 0, adBoostUntil: 0, sound: true, rebirthArm: false, prestigeArm: false,
-    stage: 1, animePets: null, animeOwned: {}, bossWins: 0, bossReadyAt: 0
+    stage: 1, animePets: null, animeOwned: {}, bossWins: 0, bossReadyAt: 0,
+    buyMax: false, daily: { lastClaim: "", streak: 0 },
+    stage3Pets: null, stage3Owned: {}, boss3Wins: 0, boss3ReadyAt: 0
   };
   PETS.forEach(function(p){ S.owned[p.id]=0; });
 
@@ -620,6 +729,12 @@
         animeOwned: S.animeOwned,
         bossWins: S.bossWins,
         bossReadyAt: S.bossReadyAt,
+        buyMax: S.buyMax,
+        daily: S.daily,
+        stage3Pets: S.stage3Pets,
+        stage3Owned: S.stage3Owned,
+        boss3Wins: S.boss3Wins,
+        boss3ReadyAt: S.boss3ReadyAt,
         boostUntil: S.boostUntil,
         adBoostUntil: S.adBoostUntil,
         sound: S.sound,
@@ -654,6 +769,7 @@
       if (typeof d.prestiges === "number" && isFinite(d.prestiges)) S.prestiges = Math.max(0, Math.floor(d.prestiges));
       else if (S.prestigeStars > 0) S.prestiges = 1; // a pre-Stage-2 save with stars must have prestiged
       if (d.stage === 2) S.stage = 2;
+      if (d.stage === 3) S.stage = 3;
       if (isValidAnimePets(d.animePets)) S.animePets = d.animePets;
       if (S.animePets && d.animeOwned && typeof d.animeOwned === "object"){
         S.animePets.forEach(function(p){
@@ -663,6 +779,20 @@
       }
       if (typeof d.bossWins === "number" && isFinite(d.bossWins)) S.bossWins = Math.max(0, Math.floor(d.bossWins));
       if (typeof d.bossReadyAt === "number" && isFinite(d.bossReadyAt)) S.bossReadyAt = Math.max(0, d.bossReadyAt);
+      if (typeof d.buyMax === "boolean") S.buyMax = d.buyMax;
+      if (d.daily && typeof d.daily === "object"){
+        if (typeof d.daily.lastClaim === "string") S.daily.lastClaim = d.daily.lastClaim;
+        if (typeof d.daily.streak === "number" && isFinite(d.daily.streak)) S.daily.streak = Math.max(0, Math.floor(d.daily.streak));
+      }
+      if (isValidStage3Pets(d.stage3Pets)) S.stage3Pets = d.stage3Pets;
+      if (S.stage3Pets && d.stage3Owned && typeof d.stage3Owned === "object"){
+        S.stage3Pets.forEach(function(p){
+          var n = d.stage3Owned[p.id];
+          if (typeof n === "number" && isFinite(n)) S.stage3Owned[p.id] = Math.max(0, Math.floor(n));
+        });
+      }
+      if (typeof d.boss3Wins === "number" && isFinite(d.boss3Wins)) S.boss3Wins = Math.max(0, Math.floor(d.boss3Wins));
+      if (typeof d.boss3ReadyAt === "number" && isFinite(d.boss3ReadyAt)) S.boss3ReadyAt = Math.max(0, d.boss3ReadyAt);
       if (typeof d.boostUntil === "number" && isFinite(d.boostUntil)) S.boostUntil = d.boostUntil;
       if (typeof d.adBoostUntil === "number" && isFinite(d.adBoostUntil)) S.adBoostUntil = d.adBoostUntil;
       if (typeof d.sound === "boolean") S.sound = d.sound;
@@ -684,11 +814,24 @@
     return (n/1000000000).toFixed(2).replace(/\.?0+$/,"")+"B";
   }
   function petCost(p){ return Math.ceil(p.cost * Math.pow(1.18, S.owned[p.id])); }
+  // How many of a pet can be bought at once, and for what total, given the
+  // 1.18x price growth per pet already owned. Capped at 100 per tap.
+  function maxAffordable(baseCost, ownedCount, coins){
+    var n=0, total=0, c;
+    while (n<100){
+      c=Math.ceil(baseCost*Math.pow(1.18, ownedCount+n));
+      if (total+c>coins) break;
+      total+=c; n++;
+    }
+    return { n:n, total:total };
+  }
+  function stage3PetCost(p){ return Math.ceil(p.cost * Math.pow(1.18, S.stage3Owned[p.id]||0)); }
   function animePetCost(p){ return Math.ceil(p.cost * Math.pow(1.18, S.animeOwned[p.id]||0)); }
   function basePerSec(){
     var t=0;
     PETS.forEach(function(p){ t += p.income * S.owned[p.id]; });
     if (S.animePets) S.animePets.forEach(function(p){ t += p.income * (S.animeOwned[p.id]||0); });
+    if (S.stage3Pets) S.stage3Pets.forEach(function(p){ t += p.income * (S.stage3Owned[p.id]||0); });
     return t;
   }
   function rebirthMult(){ return 1 + S.rebirths * 0.5; }
@@ -699,7 +842,7 @@
   function bossMult(){ return 1 + S.bossWins * 0.10; }
   function boostActive(){ return Date.now() < S.boostUntil; }
   function adBoostActive(){ return Date.now() < S.adBoostUntil; }
-  function totalMult(){ return rebirthMult() * prestigeMult() * bossMult() * (boostActive()?2:1) * (adBoostActive()?2:1); }
+  function totalMult(){ return rebirthMult() * prestigeMult() * bossMult() * boss3Mult() * (boostActive()?2:1) * (adBoostActive()?2:1); }
   function tapPower(){ return Math.pow(2, S.glove) * totalMult(); }
   function coinValue(){ return 5 * Math.pow(2, S.magnet) * totalMult(); }
   function perSec(){ return basePerSec() * totalMult(); }
@@ -729,12 +872,70 @@
   function sndCoin(){ beep(950,0.08,"square",0.07); beep(1420,0.12,"square",0.07,0.06); }
   function sndBuy(){ beep(660,0.1,"triangle",0.12); beep(880,0.1,"triangle",0.12,0.08); beep(1320,0.16,"triangle",0.12,0.16); }
   function sndBig(){ [523,659,784,1046,1318].forEach(function(f,i){ beep(f,0.14,"triangle",0.12,i*0.07); }); }
+  function sndWin(){ [523,659,784,1046,1318,1568].forEach(function(f,i){ beep(f,0.16,"triangle",0.13,i*0.08); }); }
+  function sndDaily(){ beep(880,0.12,"sine",0.12); beep(1174,0.12,"sine",0.12,0.1); beep(1568,0.2,"sine",0.12,0.2); }
+  function sndLose(){ beep(330,0.18,"sawtooth",0.06); beep(262,0.26,"sawtooth",0.06,0.14); }
+
+  // ---------------- DAILY REWARD ----------------
+  // One claim per calendar day. Streak grows only if yesterday was claimed;
+  // missing a day resets the streak to 1. Coins escalate by day in the
+  // streak (capped at day 7), and every 7th day also grants +1 Prestige Star.
+  var DAILY_TABLE=[500,1000,2000,3500,5000,7500,10000];
+  function todayStr(){ return new Date().toDateString(); }
+  function yesterdayStr(){ var d=new Date(); d.setDate(d.getDate()-1); return d.toDateString(); }
+  function dailyRewardFor(streak){ return DAILY_TABLE[Math.min(Math.max(streak,1)-1, DAILY_TABLE.length-1)]; }
+  function canClaimDaily(){ return S.daily.lastClaim !== todayStr(); }
+  function claimDaily(){
+    if (!canClaimDaily()) return;
+    var streak = (S.daily.lastClaim === yesterdayStr()) ? S.daily.streak + 1 : 1;
+    S.daily.streak = streak;
+    S.daily.lastClaim = todayStr();
+    var coins = dailyRewardFor(streak);
+    earn(coins);
+    var star = (streak % 7 === 0);
+    if (star) S.prestigeStars++;
+    sndDaily(); saveGame();
+    toast(star
+      ? "🎁 Day "+streak+" reward: +"+fmt(coins)+" coins AND +1 ⭐ Prestige Star!"
+      : "🎁 Day "+streak+" reward: +"+fmt(coins)+" coins! Come back tomorrow for Day "+(streak+1)+".");
+    refresh();
+  }
+  function refreshDaily(){
+    var btn=$("dailyBtn"), txt=$("dailyText");
+    if (!btn) return;
+    if (canClaimDaily()){
+      var nextStreak = (S.daily.lastClaim === yesterdayStr()) ? S.daily.streak + 1 : 1;
+      btn.disabled=false;
+      btn.textContent="🎁 Claim Day "+nextStreak+" — "+fmt(dailyRewardFor(nextStreak))+" coins"+(nextStreak%7===0?" + 1 ⭐":"");
+      txt.textContent="Streak: "+S.daily.streak+" day"+(S.daily.streak===1?"":"s")+" in a row. Day 7 gives a ⭐ Prestige Star too!";
+    } else {
+      btn.disabled=true;
+      btn.textContent="✅ Claimed today — come back tomorrow!";
+      txt.textContent="Streak: "+S.daily.streak+" day"+(S.daily.streak===1?"":"s")+" in a row. Next reward: "+fmt(dailyRewardFor(S.daily.streak+1))+" coins.";
+    }
+  }
+  $("dailyBtn").addEventListener("click", claimDaily);
 
   // ---------------- TOAST ----------------
   var toastTimer=null;
   function toast(msg){
     var t=$("toast"); t.textContent=msg; t.classList.add("show");
     clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2600);
+  }
+
+  // ---------------- TAP FX (visual only, no text) ----------------
+  function spawnTapFx(x, y, farm){
+    var ring=document.createElement("div"); ring.className="tap-ring";
+    ring.style.left=x+"px"; ring.style.top=y+"px";
+    farm.appendChild(ring); setTimeout(function(){ ring.remove(); },480);
+    for (var i=0;i<4;i++){
+      var s=document.createElement("div"); s.className="sparkle";
+      s.style.left=(x-6+Math.random()*12)+"px"; s.style.top=(y-6+Math.random()*12)+"px";
+      s.style.setProperty("--dx", ((Math.random()*70)-35)+"px");
+      s.style.setProperty("--dy", (-(30+Math.random()*45))+"px");
+      farm.appendChild(s);
+      (function(el){ setTimeout(function(){ el.remove(); },620); })(s);
+    }
   }
 
   // ---------------- FLOATING TEXT ----------------
@@ -752,13 +953,22 @@
       '<div class="pet-emoji" role="img" aria-label="'+p.alt+'">'+p.emoji+'</div>' +
       '<div class="pet-info"><span class="rarity '+p.rclass+'">'+p.rarity+'</span>' +
       '<span class="owned-badge" id="own-'+p.id+'" style="display:none"></span>' +
-      '<h3>'+p.name+'</h3><p class="pet-desc">'+p.desc+'</p><p>+'+fmt(p.income)+' coins / sec each</p></div>';
+      '<h3>'+p.name+'</h3><p class="pet-desc">'+p.desc+'</p><p>+'+fmt(p.income)+' coins / sec each</p><p class="pet-prog" id="prog-'+p.id+'"></p><div class="pet-bar"><i id="pbar-'+p.id+'"></i></div></div>';
     var btn=document.createElement("button"); btn.className="buy-btn"; btn.id="buy-"+p.id;
     btn.setAttribute("aria-label","Buy "+p.name);
     btn.addEventListener("click", function(){ buyPet(p, btn); });
     card.appendChild(btn); shopEl.appendChild(card); buyBtns[p.id]=btn;
   });
   function buyPet(p, btn){
+    if (S.buyMax){
+      var m=maxAffordable(p.cost, S.owned[p.id], S.coins);
+      if (m.n < 1) return;
+      S.coins -= m.total; S.owned[p.id]+=m.n;
+      sndBuy(); for (var i=0;i<m.n;i++) addFarmPet(p);
+      saveGame();
+      toast(m.n+"× "+p.name+" joined your farm! 🎉");
+      refresh(); return;
+    }
     var c=petCost(p);
     if (S.coins < c) return;
     S.coins -= c; S.owned[p.id]++;
@@ -766,6 +976,11 @@
     toast(p.name+" joined your farm! 🎉");
     refresh();
   }
+  // Buy ×1 / Buy MAX toggle — applies to every shop (Stage 1, 2 and 3).
+  $("buyModeBtn").addEventListener("click", function(){
+    S.buyMax=!S.buyMax; saveGame(); refresh();
+    toast(S.buyMax ? "Buy MAX on — one tap buys as many as you can afford!" : "Buy ×1 on — back to buying one pet at a time.");
+  });
 
   // ---------------- FARM PETS (visual) ----------------
   var petLayer=$("petLayer"), farmEl=$("farm"), farmPetEls=[];
@@ -787,6 +1002,10 @@
     if (S.stage === 2){
       if (S.animePets) S.animePets.forEach(function(p){
         for (var i=0;i<(S.animeOwned[p.id]||0);i++) addFarmPetVisual(p.emoji, p.color);
+      });
+    } else if (S.stage === 3){
+      if (S.stage3Pets) S.stage3Pets.forEach(function(p){
+        for (var i=0;i<(S.stage3Owned[p.id]||0);i++) addFarmPetVisual(p.emoji, p.color);
       });
     } else {
       PETS.forEach(function(p){
@@ -815,6 +1034,7 @@
     var r=farmEl.getBoundingClientRect();
     var x=(e.clientX||r.left+r.width/2)-r.left, y=(e.clientY||r.top+r.height/2)-r.top;
     floatTxt(x-16, y-30, "+"+fmt(gain), farmEl);
+    spawnTapFx(x, y, farmEl);
     sndTap(); refresh();
   });
 
@@ -953,7 +1173,7 @@
       return;
     }
     S.coins-=c; S.rebirths++; S.rebirthArm=false;
-    S.bossReadyAt=0; // a Rebirth also brings the Shadow Star Boss back
+    S.bossReadyAt=0; S.boss3ReadyAt=0; // a Rebirth also brings both bosses back
     sndBig(); saveGame(); toast("REBIRTH! Earnings now ×"+rebirthMult().toFixed(1)+" forever 🌀");
     refresh();
   });
@@ -995,10 +1215,10 @@
   // No copyrighted characters anywhere.
   var ANIME_FIRST=["Kira","Yuki","Ren","Sora","Momo","Hana","Aki","Rin","Yuna","Saki","Niko","Kai"];
   var ANIME_SECOND=["Star","Moon","Blade","Spirit","Bloom","Storm","Song","Fox","Wave","Flame","Dream","Petal"];
-  var ANIME_FACES=[["🦊","✨"],["🐱","🎀"],["🐰","🌸"],["🦉","🔮"],["🐼","🍡"],["🦄","🌈"],["🐺","🌙"],["🐶","🍓"],["🦋","💜"],["🐯","⚡"],["🐸","🍀"],["🐣","⭐"]];
+  var ANIME_FACES=[["🦊","✨"],["🐱","🎀"],["🐰","🌸"],["🦉","🔮"],["🐼","🍡"],["🦄","🌈"],["🐺","🌙"],["🐶","🍓"],["🦋","💜"],["🐯","⚡"],["🐸","🍀"],["🐣","⭐"],["🦌","🌟"],["🦔","🍂"]];
   var ANIME_COLORS=["#fbcfe8","#ddd6fe","#bfdbfe","#bbf7d0","#fef08a","#fed7aa","#fecdd3","#a5f3fc","#e9d5ff","#fde68a"];
-  var ANIME_TRAITS=["cheerful","shy","brave","sleepy","mischievous","gentle","sparkly","curious"];
-  var ANIME_ROLES=["star gardener","moon baker","cloud rider","pocket knight","song keeper","dream fisher","petal dancer","storm chaser"];
+  var ANIME_TRAITS=["cheerful","shy","brave","sleepy","mischievous","gentle","sparkly","curious","bubbly","daydreamy"];
+  var ANIME_ROLES=["star gardener","moon baker","cloud rider","pocket knight","song keeper","dream fisher","petal dancer","storm chaser","cloud surfer","lantern painter"];
   var ANIME_HOBBIES=["collects shiny dewdrops","sings to the cherry trees","naps on floating lanterns","trades wishes with fireflies","paints rainbows on puddles","guards a tiny treasure chest","dances when nobody is watching","writes letters to the moon"];
   var ANIME_TIERS=[
     {rarity:"Common",    rclass:"r-common",    base:100},
@@ -1064,12 +1284,12 @@
     endBossFight();
     S.bossWins++; S.bossReadyAt=Date.now()+BOSS_RETURN_MS;
     earn(BOSS_REWARD);
-    sndBig(); saveGame();
+    sndWin(); saveGame();
     toast("🏆 BOSS DEFEATED! +"+fmt(BOSS_REWARD)+" coins and +10% coins forever (now +"+(S.bossWins*10)+"%)!");
     refresh();
   }
   function loseBoss(){
-    endBossFight();
+    endBossFight(); sndLose();
     toast("⏱ Time's up! The boss slipped away — no penalty, try again!");
     refresh();
   }
@@ -1101,7 +1321,7 @@
         '<div class="pet-emoji anime-emoji" style="background:'+p.color+'" role="img" aria-label="'+p.alt+'">'+p.emoji+'</div>' +
         '<div class="pet-info"><span class="rarity '+p.rclass+'">'+p.rarity+'</span>' +
         '<span class="owned-badge" id="aown-'+p.id+'" style="display:none"></span>' +
-        '<h3>'+p.name+'</h3><p class="pet-desc">'+p.desc+'</p><p>+'+fmt(p.income)+' coins / sec each</p></div>';
+        '<h3>'+p.name+'</h3><p class="pet-desc">'+p.desc+'</p><p>+'+fmt(p.income)+' coins / sec each</p><p class="pet-prog" id="aprog-'+p.id+'"></p><div class="pet-bar"><i id="abar-'+p.id+'"></i></div></div>';
       var btn=document.createElement("button"); btn.className="buy-btn"; btn.id="abuy-"+p.id;
       btn.setAttribute("aria-label","Buy "+p.name);
       btn.addEventListener("click", function(){ buyAnimePet(p); });
@@ -1109,6 +1329,17 @@
     });
   }
   function buyAnimePet(p){
+    if (S.buyMax){
+      var m=maxAffordable(p.cost, S.animeOwned[p.id]||0, S.coins);
+      if (m.n < 1) return;
+      S.coins-=m.total; S.animeOwned[p.id]=(S.animeOwned[p.id]||0)+m.n;
+      sndBuy();
+      if (S.stage===2) for (var i=0;i<m.n;i++) addFarmPetVisual(p.emoji, p.color);
+      saveGame();
+      if (animeKindsOwned()===6) toast("All 6 anime pets owned — the Shadow Star Boss has appeared! 👹");
+      else toast(m.n+"× "+p.name+" joined Anime World! 🌸");
+      refresh(); return;
+    }
     var c=animePetCost(p);
     if (S.coins < c) return;
     S.coins-=c; S.animeOwned[p.id]=(S.animeOwned[p.id]||0)+1;
@@ -1122,18 +1353,26 @@
 
   // ---- Stage tabs ----
   function applyStage(){
-    var anime=(S.stage===2);
+    var anime=(S.stage===2), sky=(S.stage===3);
     farmEl.classList.toggle("anime", anime);
-    $("stage1Shop").style.display=anime?"none":"";
+    farmEl.classList.toggle("sky", sky);
+    $("stage1Shop").style.display=(anime||sky)?"none":"";
     $("stage2Area").style.display=anime?"":"none";
-    $("tabStage1").classList.toggle("active", !anime);
+    $("stage3Area").style.display=sky?"":"none";
+    $("tabStage1").classList.toggle("active", !anime && !sky);
     $("tabStage2").classList.toggle("active", anime);
-    $("tabStage1").setAttribute("aria-selected", anime?"false":"true");
+    $("tabStage3").classList.toggle("active", sky);
+    $("tabStage1").setAttribute("aria-selected", (!anime && !sky)?"true":"false");
     $("tabStage2").setAttribute("aria-selected", anime?"true":"false");
+    $("tabStage3").setAttribute("aria-selected", sky?"true":"false");
     if (anime && S.animePets && S.animePets[0]){
       $("heroEmoji").textContent=S.animePets[0].emoji;
       $("heroName").textContent=S.animePets[0].name;
       heroBtn.setAttribute("aria-label","Tap "+S.animePets[0].name+" to earn coins");
+    } else if (sky && S.stage3Pets && S.stage3Pets[0]){
+      $("heroEmoji").textContent=S.stage3Pets[0].emoji;
+      $("heroName").textContent=S.stage3Pets[0].name;
+      heroBtn.setAttribute("aria-label","Tap "+S.stage3Pets[0].name+" to earn coins");
     } else {
       $("heroEmoji").textContent="🍌🐵";
       $("heroName").textContent="Banana Chimp";
@@ -1146,11 +1385,17 @@
       toast("🔒 Stage 2 — Anime World unlocks after your 1st Prestige!");
       return;
     }
+    if (n===3 && !stage3Unlocked()){
+      toast("🔒 Stage 3 — Sky World unlocks after your 2nd Prestige!");
+      return;
+    }
     if (n===2 && !S.animePets){ S.animePets=generateAnimePets(); S.animeOwned={}; buildAnimeShop(); }
+    if (n===3 && !S.stage3Pets){ S.stage3Pets=generateStage3Pets(); S.stage3Owned={}; buildStage3Shop(); }
     S.stage=n; applyStage(); saveGame(); refresh();
   }
   $("tabStage1").addEventListener("click", function(){ setStage(1); });
   $("tabStage2").addEventListener("click", function(){ setStage(2); });
+  $("tabStage3").addEventListener("click", function(){ setStage(3); });
 
   // ---- Re-roll ----
   var rerollArm=false, rerollTimer=null;
@@ -1192,8 +1437,14 @@
       S.animePets.forEach(function(p){
         var btn=animeBuyBtns[p.id]; if (!btn) return;
         var c=animePetCost(p);
-        btn.innerHTML="Buy<small>"+fmt(c)+" coins</small>";
+        var m=S.buyMax ? maxAffordable(p.cost, S.animeOwned[p.id]||0, S.coins) : null;
+        var showCost=(m && m.n>0) ? m.total : c;
+        btn.innerHTML=(S.buyMax?"Buy MAX":"Buy")+"<small>"+fmt(showCost)+" coins</small>";
         btn.disabled=S.coins<c; btn.classList.toggle("can", S.coins>=c);
+        var aprog=$("aprog-"+p.id);
+        if (aprog) aprog.textContent=Math.min(100, Math.floor(S.coins/c*100))+"% to next "+p.name;
+        var abar=$("abar-"+p.id);
+        if (abar) abar.style.width=Math.min(100, Math.floor(S.coins/c*100))+"%";
         var own=$("aown-"+p.id);
         if (own){
           if ((S.animeOwned[p.id]||0)>0){ own.style.display="inline-block"; own.textContent="×"+S.animeOwned[p.id]+" owned"; }
@@ -1232,7 +1483,233 @@
     }
   }
 
+  // ---------------- STAGE 3 — SKY WORLD ----------------
+  // Fully original generated pets, same pattern as Stage 2 but with a
+  // sky theme: cloud / storm / sun / rainbow names, faces and colours.
+  // No copyrighted characters anywhere.
+  var SKY_FIRST=["Pip","Marina","Bram","Zara","Ember","Luna","Theo","Ivy","Noah","Skye","Milo","Wren"];
+  var SKY_SECOND=["Cloud","Storm","Sun","Rainbow","Breeze","Starlight","Thunder","Aurora","Zephyr","Comet","Mist","Sky"];
+  var SKY_FACES=[["☁️","🌈"],["🌤️","🐦"],["⛈️","⚡"],["🌞","😊"],["🌈","🦄"],["🌙","⭐"],["💨","🍃"],["❄️","✨"],["🌊","🐬"],["🔥","🌟"],["🦅","☁️"],["🌸","🌤️"]];
+  var SKY_COLORS=["#bae6fd","#fef9c3","#c7d2fe","#fbcfe8","#bbf7d0","#fed7aa","#a5f3fc","#e9d5ff","#fde68a","#fecdd3"];
+  var SKY_TRAITS=["breezy","stormy","sunny","dreamy","sparkling","gentle","brave","sleepy"];
+  var SKY_ROLES=["cloud shepherd","storm singer","sun keeper","rainbow painter","wind rider","star catcher","thunder drummer","mist weaver"];
+  var SKY_HOBBIES=["rides rainbows between clouds","collects lightning in a jar","sings to the morning sun","paints the sky pink at sunset","races the wind across the farm","counts stars from the highest cloud","naps on a soft white cloud","trades wishes with passing birds"];
+  var SKY_TIERS=[
+    {rarity:"Common",    rclass:"r-common",    base:1000},
+    {rarity:"Rare",      rclass:"r-rare",      base:5000},
+    {rarity:"Epic",      rclass:"r-epic",      base:25000},
+    {rarity:"Legendary", rclass:"r-legendary", base:120000},
+    {rarity:"Mythic",    rclass:"r-mythic",    base:600000},
+    {rarity:"Cosmic",    rclass:"r-god",       base:3000000}
+  ];
+  var REROLL3_COST=100000;
+  function generateStage3Pets(){
+    var pets=[], usedNames=[], usedFaces=[];
+    for (var i=0;i<6;i++){
+      var name, guard=0;
+      do { name=pickA(SKY_FIRST)+" "+pickA(SKY_SECOND); guard++; } while (usedNames.indexOf(name)>=0 && guard<40);
+      usedNames.push(name);
+      var face=SKY_FACES[pickUnusedIdx(SKY_FACES, usedFaces)];
+      var tier=SKY_TIERS[i];
+      var cost=Math.max(10, Math.round(tier.base*(0.85+Math.random()*0.3)/10)*10);
+      var income=Math.max(10, Math.round(cost*(0.018+Math.random()*0.008)));
+      pets.push({
+        id:"sky"+i, name:name, emoji:face[0]+face[1], color:pickA(SKY_COLORS),
+        rarity:tier.rarity, rclass:tier.rclass, cost:cost, income:income,
+        desc:name+" is a "+pickA(SKY_TRAITS)+" "+pickA(SKY_ROLES)+" who "+pickA(SKY_HOBBIES)+".",
+        alt:name+", an original generated sky pet"
+      });
+    }
+    return pets;
+  }
+  function isValidStage3Pets(a){
+    if (!Array.isArray(a) || a.length!==6) return false;
+    for (var i=0;i<a.length;i++){
+      var p=a[i];
+      if (!p || typeof p.id!=="string" || typeof p.name!=="string" || typeof p.emoji!=="string" ||
+          typeof p.desc!=="string" || typeof p.color!=="string" || typeof p.rarity!=="string" || typeof p.rclass!=="string" ||
+          typeof p.cost!=="number" || !isFinite(p.cost) || typeof p.income!=="number" || !isFinite(p.income)) return false;
+    }
+    return true;
+  }
+  function stage3Unlocked(){ return S.prestiges>=2; }
+  function stage3KindsOwned(){
+    if (!S.stage3Pets) return 0;
+    var n=0; S.stage3Pets.forEach(function(p){ if ((S.stage3Owned[p.id]||0)>0) n++; });
+    return n;
+  }
+  function boss3Mult(){ return 1 + S.boss3Wins * 0.15; }
+
+  // ---- Sky Boss state (fight itself is session-only; wins/cooldown saved) ----
+  var BOSS3_HP=2000, BOSS3_REWARD=250000, BOSS3_TIME=30, BOSS3_RETURN_MS=3600000;
+  var boss3Fight={active:false, hp:BOSS3_HP, endsAt:0};
+  var boss3Btn=$("boss3Btn"), boss3FightBtn=$("boss3FightBtn");
+  function boss3Ready(){ return stage3Unlocked() && stage3KindsOwned()>=6 && !boss3Fight.active && Date.now()>=S.boss3ReadyAt; }
+  function updateBoss3FightUI(){
+    var left=Math.max(0,(boss3Fight.endsAt-Date.now())/1000);
+    $("boss3HpBar").style.width=Math.max(0,boss3Fight.hp/BOSS3_HP*100)+"%";
+    $("boss3HpText").textContent="Boss HP: "+Math.max(0,Math.ceil(boss3Fight.hp))+" / "+BOSS3_HP+" — ⏱ "+left.toFixed(1)+"s left!";
+    $("boss3Status").textContent="TAP THE BOSS! Each tap hits for "+fmt(Math.max(1,tapPower()))+" damage!";
+  }
+  function endBoss3Fight(){ boss3Fight.active=false; boss3Btn.disabled=true; boss3Btn.classList.remove("fighting"); }
+  function winBoss3(){
+    endBoss3Fight();
+    S.boss3Wins++; S.boss3ReadyAt=Date.now()+BOSS3_RETURN_MS;
+    earn(BOSS3_REWARD);
+    sndWin(); saveGame();
+    toast("🏆 GOLDEN STORM BOSS DEFEATED! +"+fmt(BOSS3_REWARD)+" coins and +15% coins forever (now +"+(S.boss3Wins*15)+"%)!");
+    refresh();
+  }
+  function loseBoss3(){
+    endBoss3Fight(); sndLose();
+    toast("⏱ Time's up! The storm slipped away — no penalty, try again!");
+    refresh();
+  }
+  boss3FightBtn.addEventListener("click", function(){
+    if (!boss3Ready()) return;
+    boss3Fight.active=true; boss3Fight.hp=BOSS3_HP; boss3Fight.endsAt=Date.now()+BOSS3_TIME*1000;
+    boss3Btn.disabled=false; boss3Btn.classList.add("fighting");
+    sndBig();
+    toast("⚔️ Golden Storm Boss! Tap him as fast as you can — 30 seconds!");
+    updateBoss3FightUI(); refresh();
+  });
+  boss3Btn.addEventListener("pointerdown", function(e){
+    if (!boss3Fight.active) return;
+    e.preventDefault();
+    boss3Fight.hp-=Math.max(1, tapPower());
+    sndTap();
+    boss3Btn.classList.remove("squish"); void boss3Btn.offsetWidth; boss3Btn.classList.add("squish");
+    if (boss3Fight.hp<=0) winBoss3(); else updateBoss3FightUI();
+  });
+
+  // ---- Sky shop ----
+  var shop3El=$("shop3"), stage3BuyBtns={};
+  function buildStage3Shop(){
+    shop3El.innerHTML=""; stage3BuyBtns={};
+    if (!S.stage3Pets) return;
+    S.stage3Pets.forEach(function(p){
+      var card=document.createElement("div"); card.className="pet-card";
+      card.innerHTML =
+        '<div class="pet-emoji anime-emoji" style="background:'+p.color+'" role="img" aria-label="'+p.alt+'">'+p.emoji+'</div>' +
+        '<div class="pet-info"><span class="rarity '+p.rclass+'">'+p.rarity+'</span>' +
+        '<span class="owned-badge" id="s3own-'+p.id+'" style="display:none"></span>' +
+        '<h3>'+p.name+'</h3><p class="pet-desc">'+p.desc+'</p><p>+'+fmt(p.income)+' coins / sec each</p><p class="pet-prog" id="s3prog-'+p.id+'"></p><div class="pet-bar"><i id="s3bar-'+p.id+'"></i></div></div>';
+      var btn=document.createElement("button"); btn.className="buy-btn"; btn.id="s3buy-"+p.id;
+      btn.setAttribute("aria-label","Buy "+p.name);
+      btn.addEventListener("click", function(){ buyStage3Pet(p); });
+      card.appendChild(btn); shop3El.appendChild(card); stage3BuyBtns[p.id]=btn;
+    });
+  }
+  function buyStage3Pet(p){
+    if (S.buyMax){
+      var m=maxAffordable(p.cost, S.stage3Owned[p.id]||0, S.coins);
+      if (m.n < 1) return;
+      S.coins-=m.total; S.stage3Owned[p.id]=(S.stage3Owned[p.id]||0)+m.n;
+      sndBuy();
+      if (S.stage===3) for (var i=0;i<m.n;i++) addFarmPetVisual(p.emoji, p.color);
+      saveGame();
+      if (stage3KindsOwned()===6) toast("All 6 sky pets owned — the Golden Storm Boss has appeared! ⛈️");
+      else toast(m.n+"× "+p.name+" joined Sky World! ☁️");
+      refresh(); return;
+    }
+    var c=stage3PetCost(p);
+    if (S.coins < c) return;
+    S.coins-=c; S.stage3Owned[p.id]=(S.stage3Owned[p.id]||0)+1;
+    sndBuy();
+    if (S.stage===3) addFarmPetVisual(p.emoji, p.color);
+    saveGame();
+    if (stage3KindsOwned()===6 && (S.stage3Owned[p.id]===1)) toast("All 6 sky pets owned — the Golden Storm Boss has appeared! ⛈️");
+    else toast(p.name+" joined Sky World! ☁️");
+    refresh();
+  }
+
+  // ---- Stage 3 refresh (called from refresh()) ----
+  function refreshStage3(){
+    var unlocked=stage3Unlocked();
+    $("tab3Lock").textContent=unlocked?"":"🔒";
+    $("stage3LockNote").style.display=unlocked?"none":"";
+    if (unlocked && !S.stage3Pets){
+      S.stage3Pets=generateStage3Pets();
+      if (!S.stage3Owned || typeof S.stage3Owned!=="object") S.stage3Owned={};
+      buildStage3Shop(); saveGame();
+      toast("☁️ Sky World unlocked — your 6 sky pets were generated!");
+      if (S.stage===3) applyStage();
+    }
+    if (S.stage3Pets){
+      S.stage3Pets.forEach(function(p){
+        var btn=stage3BuyBtns[p.id]; if (!btn) return;
+        var c=stage3PetCost(p);
+        var m=S.buyMax ? maxAffordable(p.cost, S.stage3Owned[p.id]||0, S.coins) : null;
+        var showCost=(m && m.n>0) ? m.total : c;
+        btn.innerHTML=(S.buyMax?"Buy MAX":"Buy")+"<small>"+fmt(showCost)+" coins</small>";
+        btn.disabled=S.coins<c; btn.classList.toggle("can", S.coins>=c);
+        var own=$("s3own-"+p.id);
+        if (own){
+          if ((S.stage3Owned[p.id]||0)>0){ own.style.display="inline-block"; own.textContent="×"+S.stage3Owned[p.id]+" owned"; }
+          else { own.style.display="none"; own.textContent=""; }
+        }
+        var prog=$("s3prog-"+p.id);
+        if (prog) prog.textContent=Math.min(100, Math.floor(S.coins/c*100))+"% to next "+p.name;
+        var s3bar=$("s3bar-"+p.id);
+        if (s3bar) s3bar.style.width=Math.min(100, Math.floor(S.coins/c*100))+"%";
+      });
+    }
+    var rb=$("reroll3Btn");
+    if (!reroll3Arm){
+      rb.textContent="🎲 Re-roll all 6 sky pets — "+fmt(REROLL3_COST)+" coins";
+      rb.classList.remove("confirm");
+    }
+    rb.disabled=S.coins<REROLL3_COST;
+
+    $("boss3BonusNow").textContent="Boss bonus so far: +"+(S.boss3Wins*15)+"% ("+S.boss3Wins+" win"+(S.boss3Wins===1?"":"s")+")";
+    if (boss3Fight.active){
+      boss3FightBtn.disabled=true; boss3FightBtn.textContent="⚔️ Fight in progress…";
+    } else {
+      var kinds=stage3KindsOwned(), ready=boss3Ready();
+      boss3Btn.disabled=true; boss3Btn.classList.remove("fighting");
+      if (kinds<6){
+        $("boss3Status").textContent="🔒 Own all 6 Sky World pets to summon the Golden Storm Boss — you have "+kinds+" of 6 kinds.";
+        $("boss3HpBar").style.width="100%";
+        $("boss3HpText").textContent="Boss HP: "+fmt(BOSS3_HP)+" / "+fmt(BOSS3_HP);
+      } else if (Date.now()<S.boss3ReadyAt){
+        $("boss3Status").textContent="💤 Boss defeated! He returns in "+fmtClock(S.boss3ReadyAt-Date.now())+" — or straight after your next Rebirth.";
+        $("boss3HpBar").style.width="0%";
+        $("boss3HpText").textContent="Boss is recovering…";
+      } else {
+        $("boss3Status").textContent="⚔️ The Golden Storm Boss is here! Tap Fight, then tap the boss as fast as you can — you have 30 seconds. Each tap hits for your tap power ("+fmt(Math.max(1,tapPower()))+").";
+        $("boss3HpBar").style.width="100%";
+        $("boss3HpText").textContent="Boss HP: "+fmt(BOSS3_HP)+" / "+fmt(BOSS3_HP);
+      }
+      boss3FightBtn.disabled=!ready;
+      boss3FightBtn.textContent=ready ? "⚔️ Fight the Boss — win "+fmt(BOSS3_REWARD)+" coins!" : "⚔️ Fight the Boss";
+    }
+  }
+
+  // ---- Re-roll Stage 3 ----
+  var reroll3Arm=false, reroll3Timer=null;
+  $("reroll3Btn").addEventListener("click", function(){
+    var btn=this;
+    if (S.coins < REROLL3_COST) return;
+    if (!reroll3Arm){
+      reroll3Arm=true;
+      btn.textContent="Are you sure? Tap again — "+fmt(REROLL3_COST)+" coins for 6 brand-new sky pets (your current Sky World pets are replaced)";
+      btn.classList.add("confirm");
+      clearTimeout(reroll3Timer);
+      reroll3Timer=setTimeout(function(){ reroll3Arm=false; refresh(); }, 4000);
+      return;
+    }
+    clearTimeout(reroll3Timer); reroll3Arm=false;
+    S.coins-=REROLL3_COST;
+    endBoss3Fight();
+    S.stage3Pets=generateStage3Pets(); S.stage3Owned={};
+    buildStage3Shop(); rebuildFarmVisuals();
+    sndBig(); saveGame();
+    toast("🎲 New Sky World generated — 6 brand-new pets!");
+    refresh();
+  });
+
   buildAnimeShop();
+  buildStage3Shop();
   applyStage();
 
   // ---------------- SOUND TOGGLE ----------------
@@ -1263,9 +1740,11 @@
     S.coins=0; S.totalEarned=0; S.runEarned=0; S.glove=0; S.magnet=0; S.rebirths=0; S.prestigeStars=0; S.prestiges=0;
     S.combo=0; S.comboTimer=0; S.boostUntil=0; S.adBoostUntil=0; S.rebirthArm=false; S.prestigeArm=false;
     S.animePets=null; S.animeOwned={}; S.bossWins=0; S.bossReadyAt=0; S.stage=1;
-    endBossFight();
+    S.stage3Pets=null; S.stage3Owned={}; S.boss3Wins=0; S.boss3ReadyAt=0;
+    S.daily={lastClaim:"", streak:0}; S.buyMax=false;
+    endBossFight(); endBoss3Fight();
     PETS.forEach(function(p){ S.owned[p.id]=0; });
-    buildAnimeShop(); applyStage();
+    buildAnimeShop(); buildStage3Shop(); applyStage();
     btn.textContent="Reset progress"; btn.classList.remove("confirm");
     saveGame();
     toast("Progress reset — fresh farm! 🌱");
@@ -1289,10 +1768,19 @@
     $("gloveLvl").textContent=S.glove?("Lv "+S.glove):"";
     $("magnetLvl").textContent=S.magnet?("Lv "+S.magnet):"";
 
+    var buyModeBtn=$("buyModeBtn");
+    buyModeBtn.textContent=S.buyMax ? "Buy MAX — tap to switch to ×1" : "Buy ×1 — tap to switch to MAX";
+    buyModeBtn.classList.toggle("max", S.buyMax);
     PETS.forEach(function(p){
       var c=petCost(p), btn=buyBtns[p.id];
-      btn.innerHTML="Buy<small>"+fmt(c)+" coins</small>";
+      var m=S.buyMax ? maxAffordable(p.cost, S.owned[p.id], S.coins) : null;
+      var showCost=(m && m.n>0) ? m.total : c;
+      btn.innerHTML=(S.buyMax?"Buy MAX":"Buy")+"<small>"+fmt(showCost)+" coins</small>";
       btn.disabled=S.coins<c; btn.classList.toggle("can", S.coins>=c);
+      var prog=$("prog-"+p.id);
+      if (prog) prog.textContent=Math.min(100, Math.floor(S.coins/c*100))+"% to next "+p.name;
+      var pbar=$("pbar-"+p.id);
+      if (pbar) pbar.style.width=Math.min(100, Math.floor(S.coins/c*100))+"%";
       var own=$("own-"+p.id);
       if (S.owned[p.id]>0){ own.style.display="inline-block"; own.textContent="×"+S.owned[p.id]+" owned"; }
       else { own.style.display="none"; own.textContent=""; }
@@ -1337,6 +1825,8 @@
     prestigeBtn.disabled = !pUnlocked || pPending < 1;
 
     refreshStage2();
+    refreshStage3();
+    refreshDaily();
 
     var ri=rankInfo();
     $("rankName").textContent=ri.cur.name;
@@ -1378,6 +1868,10 @@
     if (bossFight.active){
       if (Date.now()>=bossFight.endsAt && bossFight.hp>0) loseBoss();
       else updateBossFightUI();
+    }
+    if (boss3Fight.active){
+      if (Date.now()>=boss3Fight.endsAt && boss3Fight.hp>0) loseBoss3();
+      else updateBoss3FightUI();
     }
     var ri=rankInfo(), idx=RANKS.indexOf(ri.cur);
     if (idx>lastRank){ lastRank=idx; sndBig(); toast("New rank: "+ri.cur.name+"!"); }
